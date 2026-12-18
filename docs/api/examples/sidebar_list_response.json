@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "d3dfe0e2-6f3a-40ef-8d16-3fe78661e4b2",
+      "title": "What was the average delivery time in October 2024?",
+      "created_at": "2026-12-18T09:55:57.229179Z",
+      "updated_at": "2026-12-18T09:55:57.243198Z",
+      "last_message_at": "2026-12-18T09:55:57.243198Z",
+      "archived_at": null
+    }
+  ],
+  "next_cursor": null
+}

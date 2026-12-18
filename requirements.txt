@@ -1,0 +1,32 @@
+# Datra: Phase 1 (data foundation) + Phase 2 (intelligence layer + CLI). Python 3.12.
+# Install:  python -m venv .venv ; .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# --- Phase 1: data foundation ---
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+SQLAlchemy==2.0.51
+psycopg[binary]==3.3.8
+python-dotenv==1.2.4
+requests==2.34.2
+
+# --- Phase 2: intelligence layer ---
+sqlglot==30.40.0
+pydantic==2.13.4
+langgraph==1.2.20
+pgvector==0.5.1
+
+# Embeddings for document search (heavy: pulls torch). If torch cannot load on your machine (e.g. an OS
+# application-control policy), the code falls back automatically to a built-in lexical embedder.
+sentence-transformers==6.3.0
+
+# --- Phase 3: backend API ---
+fastapi==0.168.2
+starlette==1.10.0
+uvicorn==0.58.0
+
+# --- Tests ---
+pytest==9.2.0
+httpx2==2.18.1   # starlette.testclient (offline API tests)
+
+# Not used: the official `anthropic` SDK (the LLM adapter calls the Messages REST API with `requests`).

@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-surface font-body text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container;
+  }
+  :focus-visible {
+    outline: 2px solid theme("colors.primary");
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded bg-surface-container px-gutter-md py-gutter-sm text-label-lg text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded bg-primary px-gutter-lg py-gutter-sm text-label-lg text-on-primary transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .icon-btn {
+    @apply inline-flex h-8 w-8 items-center justify-center rounded text-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-surface-container-high hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary;
+  }
+  .prose-datra > * + * {
+    @apply mt-gutter-md;
+  }
+  .prose-datra strong {
+    @apply font-medium;
+  }
+  .prose-datra ul {
+    @apply list-disc pl-5;
+  }
+  .prose-datra ol {
+    @apply list-decimal pl-5;
+  }
+  .prose-datra code {
+    @apply rounded-sm bg-surface-container-high px-1 font-mono text-mono-sm;
+  }
+  .prose-datra h1,
+  .prose-datra h2,
+  .prose-datra h3 {
+    @apply font-title text-title-lg;
+  }
+}

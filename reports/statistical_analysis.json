@@ -1,0 +1,856 @@
+{
+ "n_orders": 5000,
+ "tests": [
+  {
+   "test": "Rating vs minutes late/early vs promise",
+   "type": "correlation",
+   "x": "rating",
+   "y": "minutes_vs_promise",
+   "n": 5000,
+   "pearson_r": 0.0002,
+   "spearman_rho": -0.0078,
+   "p": 0.5806129513765742,
+   "effect": 0.00781521770676003,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Rating vs order-to-delivery minutes",
+   "type": "correlation",
+   "x": "rating",
+   "y": "minutes",
+   "n": 5000,
+   "pearson_r": -0.0047,
+   "spearman_rho": -0.009,
+   "p": 0.5268612587685682,
+   "effect": 0.00895126714297328,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Rating vs delivery distance",
+   "type": "correlation",
+   "x": "rating",
+   "y": "distance_km",
+   "n": 5000,
+   "pearson_r": 0.0085,
+   "spearman_rho": 0.0087,
+   "p": 0.5387493254170765,
+   "effect": 0.008695256180488546,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Rating vs order value",
+   "type": "correlation",
+   "x": "rating",
+   "y": "order_total",
+   "n": 5000,
+   "pearson_r": -0.0046,
+   "spearman_rho": -0.0086,
+   "p": 0.5420735056785706,
+   "effect": 0.008624179614688978,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery minutes vs distance",
+   "type": "correlation",
+   "x": "minutes",
+   "y": "distance_km",
+   "n": 5000,
+   "pearson_r": 0.0028,
+   "spearman_rho": 0.0055,
+   "p": 0.6960585517051296,
+   "effect": 0.005525915200840558,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Order value vs quantity",
+   "type": "correlation",
+   "x": "order_total",
+   "y": "quantity",
+   "n": 5000,
+   "pearson_r": 0.5401,
+   "spearman_rho": 0.5015,
+   "p": 0.0,
+   "effect": 0.5014557105727063,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 0.0,
+   "significant": true,
+   "strength": "strong",
+   "meaningful": true
+  },
+  {
+   "test": "Rating by delivery status",
+   "type": "group difference",
+   "value": "rating",
+   "group": "delivery_status",
+   "groups": 3,
+   "n": 5000,
+   "statistic": 1.201,
+   "p": 0.5486485934200331,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Slightly Delayed",
+    3.392
+   ],
+   "lowest": [
+    "Significantly Delayed",
+    3.327
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Rating by customer segment",
+   "type": "group difference",
+   "value": "rating",
+   "group": "customer_segment",
+   "groups": 4,
+   "n": 5000,
+   "statistic": 1.059,
+   "p": 0.7870095111965721,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Inactive",
+    3.366
+   ],
+   "lowest": [
+    "Premium",
+    3.321
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Rating by product category",
+   "type": "group difference",
+   "value": "rating",
+   "group": "category",
+   "groups": 11,
+   "n": 5000,
+   "statistic": 10.308,
+   "p": 0.41389953988692046,
+   "effect": 6.173607178174031e-05,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Grocery & Staples",
+    3.465
+   ],
+   "lowest": [
+    "Dairy & Breakfast",
+    3.254
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Rating by payment method",
+   "type": "group difference",
+   "value": "rating",
+   "group": "payment_method",
+   "groups": 4,
+   "n": 5000,
+   "statistic": 1.069,
+   "p": 0.784608126001103,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Wallet",
+    3.364
+   ],
+   "lowest": [
+    "UPI",
+    3.326
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery minutes by hour of day",
+   "type": "group difference",
+   "value": "minutes",
+   "group": "hour",
+   "groups": 24,
+   "n": 5000,
+   "statistic": 28.02,
+   "p": 0.21500996411105475,
+   "effect": 0.0010089292688963782,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "2",
+    20.71
+   ],
+   "lowest": [
+    "23",
+    17.887
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery minutes by weekday",
+   "type": "group difference",
+   "value": "minutes",
+   "group": "dow",
+   "groups": 7,
+   "n": 5000,
+   "statistic": 5.94,
+   "p": 0.4298949456478032,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Wednesday",
+    19.898
+   ],
+   "lowest": [
+    "Friday",
+    19.001
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery minutes by area",
+   "type": "group difference",
+   "value": "minutes",
+   "group": "area",
+   "groups": 91,
+   "n": 2232,
+   "statistic": 84.46,
+   "p": 0.6449598909128155,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Phusro",
+    29.0
+   ],
+   "lowest": [
+    "Mangalore",
+    8.0
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Order value by customer segment",
+   "type": "group difference",
+   "value": "order_total",
+   "group": "customer_segment",
+   "groups": 4,
+   "n": 5000,
+   "statistic": 5.561,
+   "p": 0.13501331960514584,
+   "effect": 0.0005126855996787987,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Regular",
+    1029.747
+   ],
+   "lowest": [
+    "New",
+    944.641
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Order value by payment method",
+   "type": "group difference",
+   "value": "order_total",
+   "group": "payment_method",
+   "groups": 4,
+   "n": 5000,
+   "statistic": 5.655,
+   "p": 0.12964798704374808,
+   "effect": 0.0005314547407161478,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Card",
+    1032.112
+   ],
+   "lowest": [
+    "Wallet",
+    959.329
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Order value by category",
+   "type": "group difference",
+   "value": "order_total",
+   "group": "category",
+   "groups": 11,
+   "n": 5000,
+   "statistic": 194.503,
+   "p": 2.2570595720583085e-36,
+   "effect": 0.03698204329518331,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Pharmacy",
+    1231.535
+   ],
+   "lowest": [
+    "Grocery & Staples",
+    801.643
+   ],
+   "p_bonferroni": 7.448296587792418e-35,
+   "significant": true,
+   "strength": "small",
+   "meaningful": true
+  },
+  {
+   "test": "Sentiment x feedback category",
+   "type": "association (chi-square)",
+   "a": "sentiment",
+   "b": "feedback_category",
+   "n": 5000,
+   "statistic": 4.48,
+   "p": 0.611579201203988,
+   "effect": 0.021173606498391357,
+   "effect_name": "Cramer's V",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Sentiment x delivery status",
+   "type": "association (chi-square)",
+   "a": "sentiment",
+   "b": "delivery_status",
+   "n": 5000,
+   "statistic": 1.06,
+   "p": 0.9000233130033026,
+   "effect": 0.010312487526008404,
+   "effect_name": "Cramer's V",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Feedback category x delivery status",
+   "type": "association (chi-square)",
+   "a": "feedback_category",
+   "b": "delivery_status",
+   "n": 5000,
+   "statistic": 8.31,
+   "p": 0.21627409754345556,
+   "effect": 0.028826714519883945,
+   "effect_name": "Cramer's V",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery status x hour of day",
+   "type": "association (chi-square)",
+   "a": "delivery_status",
+   "b": "hour",
+   "n": 5000,
+   "statistic": 54.01,
+   "p": 0.19505711545532,
+   "effect": 0.07348977291405144,
+   "effect_name": "Cramer's V",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery status x weekday",
+   "type": "association (chi-square)",
+   "a": "delivery_status",
+   "b": "dow",
+   "n": 5000,
+   "statistic": 17.72,
+   "p": 0.1244930755445761,
+   "effect": 0.04209393396433753,
+   "effect_name": "Cramer's V",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "ROAS by marketing channel",
+   "type": "group difference",
+   "value": "roas",
+   "group": "channel",
+   "groups": 4,
+   "n": 5400,
+   "statistic": 12.138,
+   "p": 0.006924621218217559,
+   "effect": 0.0016935028352075396,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Email",
+    2.49
+   ],
+   "lowest": [
+    "App",
+    2.307
+   ],
+   "p_bonferroni": 0.22851250020117944,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Click-through rate by channel",
+   "type": "group difference",
+   "value": "ctr",
+   "group": "channel",
+   "groups": 4,
+   "n": 5400,
+   "statistic": 6.674,
+   "p": 0.08306350242578957,
+   "effect": 0.000680792511542226,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Email",
+    0.149
+   ],
+   "lowest": [
+    "App",
+    0.137
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Conversion rate by channel",
+   "type": "group difference",
+   "value": "cvr",
+   "group": "channel",
+   "groups": 4,
+   "n": 5400,
+   "statistic": 2.997,
+   "p": 0.39201836852457794,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "Social Media",
+    0.146
+   ],
+   "lowest": [
+    "Email",
+    0.138
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "ROAS by target audience",
+   "type": "group difference",
+   "value": "roas",
+   "group": "target_audience",
+   "groups": 4,
+   "n": 5400,
+   "statistic": 2.218,
+   "p": 0.5283145399460822,
+   "effect": 0.0,
+   "effect_name": "epsilon^2",
+   "highest": [
+    "New Users",
+    2.433
+   ],
+   "lowest": [
+    "All",
+    2.294
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Marketing spend vs revenue",
+   "type": "correlation",
+   "x": "spend",
+   "y": "revenue_generated",
+   "n": 5400,
+   "pearson_r": -0.0136,
+   "spearman_rho": -0.0135,
+   "p": 0.3211229604756119,
+   "effect": 0.013504001087685454,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Clicks vs conversions",
+   "type": "correlation",
+   "x": "clicks",
+   "y": "conversions",
+   "n": 5400,
+   "pearson_r": -0.0029,
+   "spearman_rho": -0.0024,
+   "p": 0.8596178570164127,
+   "effect": 0.0024073222679895393,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Impressions vs clicks",
+   "type": "correlation",
+   "x": "impressions",
+   "y": "clicks",
+   "n": 5400,
+   "pearson_r": 0.0029,
+   "spearman_rho": 0.0025,
+   "p": 0.8533230626802235,
+   "effect": 0.002516478386450277,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Stock received vs damaged stock",
+   "type": "correlation",
+   "x": "stock_received",
+   "y": "damaged_stock",
+   "n": 75172,
+   "pearson_r": -0.6804,
+   "spearman_rho": -0.654,
+   "p": 0.0,
+   "effect": 0.6539713877426534,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 0.0,
+   "significant": true,
+   "strength": "strong",
+   "meaningful": true
+  },
+  {
+   "test": "Delivery minutes: rain vs dry (weather-matched orders)",
+   "type": "group difference",
+   "value": "minutes",
+   "group": "rain",
+   "groups": 2,
+   "n": 2347,
+   "statistic": 440225.0,
+   "p": 0.9242889028658423,
+   "effect": 0.0028361200965876243,
+   "effect_name": "|rank-biserial r|",
+   "highest": [
+    "dry",
+    19.538
+   ],
+   "lowest": [
+    "rain",
+    19.43
+   ],
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery minutes vs rainfall mm",
+   "type": "correlation",
+   "x": "minutes",
+   "y": "rainfall_mm",
+   "n": 2347,
+   "pearson_r": -0.0071,
+   "spearman_rho": -0.0032,
+   "p": 0.8774547831418732,
+   "effect": 0.0031845520972427345,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery minutes vs temperature",
+   "type": "correlation",
+   "x": "minutes",
+   "y": "temperature_c",
+   "n": 2347,
+   "pearson_r": -0.0303,
+   "spearman_rho": -0.0389,
+   "p": 0.05941148254444492,
+   "effect": 0.03891822269399811,
+   "effect_name": "|spearman rho|",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  },
+  {
+   "test": "Delivery status x rain",
+   "type": "association (chi-square)",
+   "a": "delivery_status",
+   "b": "rain",
+   "n": 2347,
+   "statistic": 1.57,
+   "p": 0.45521340203513305,
+   "effect": 0.02589660136192815,
+   "effect_name": "Cramer's V",
+   "p_bonferroni": 1.0,
+   "significant": false,
+   "strength": "negligible",
+   "meaningful": false
+  }
+ ],
+ "family_size": 33,
+ "sentiment_rating_bands": [
+  {
+   "sentiment": "Negative",
+   "min": 1,
+   "max": 3,
+   "mean": 2.01,
+   "size": 1642
+  },
+  {
+   "sentiment": "Neutral",
+   "min": 3,
+   "max": 4,
+   "mean": 3.52,
+   "size": 1738
+  },
+  {
+   "sentiment": "Positive",
+   "min": 4,
+   "max": 5,
+   "mean": 4.5,
+   "size": 1620
+  }
+ ],
+ "monthly_trend": {
+  "orders": {
+   "slope_per_month": -1.4416,
+   "r": -0.156,
+   "p": 0.5008272111407164
+  },
+  "delay_rate": {
+   "slope_per_month": 0.0013,
+   "r": 0.252,
+   "p": 0.26949863978311506
+  },
+  "avg_rating": {
+   "slope_per_month": -0.002,
+   "r": -0.174,
+   "p": 0.4511861080818376
+  },
+  "avg_minutes": {
+   "slope_per_month": 0.0266,
+   "r": 0.279,
+   "p": 0.22129698987225777
+  }
+ },
+ "descriptives": [
+  {
+   "metric": "Order-to-delivery minutes",
+   "n": 5000,
+   "mean": 19.43,
+   "median": 18.0,
+   "sd": 8.66,
+   "min": 5.0,
+   "max": 50.0,
+   "skew": 0.97,
+   "iqr_outliers": 161
+  },
+  {
+   "metric": "Minutes vs promise",
+   "n": 5000,
+   "mean": 4.44,
+   "median": 2.0,
+   "sd": 8.06,
+   "min": -5.0,
+   "max": 30.0,
+   "skew": 1.21,
+   "iqr_outliers": 297
+  },
+  {
+   "metric": "Distance km",
+   "n": 5000,
+   "mean": 2.72,
+   "median": 2.69,
+   "sd": 1.29,
+   "min": 0.5,
+   "max": 5.0,
+   "skew": 0.04,
+   "iqr_outliers": 0
+  },
+  {
+   "metric": "Order value INR",
+   "n": 5000,
+   "mean": 994.48,
+   "median": 795.36,
+   "sd": 774.16,
+   "min": 12.32,
+   "max": 2987.94,
+   "skew": 0.88,
+   "iqr_outliers": 0
+  },
+  {
+   "metric": "Rating",
+   "n": 5000,
+   "mean": 3.34,
+   "median": 4.0,
+   "sd": 1.19,
+   "min": 1.0,
+   "max": 5.0,
+   "skew": -0.49,
+   "iqr_outliers": 540
+  },
+  {
+   "metric": "Quantity",
+   "n": 5000,
+   "mean": 2.01,
+   "median": 2.0,
+   "sd": 0.82,
+   "min": 1.0,
+   "max": 3.0,
+   "skew": -0.01,
+   "iqr_outliers": 0
+  },
+  {
+   "metric": "Campaign spend",
+   "n": 5400,
+   "mean": 3022.19,
+   "median": 3042.48,
+   "sd": 1148.73,
+   "min": 1000.63,
+   "max": 4997.55,
+   "skew": -0.02,
+   "iqr_outliers": 0
+  },
+  {
+   "metric": "Campaign revenue",
+   "n": 5400,
+   "mean": 5961.74,
+   "median": 5935.94,
+   "sd": 2322.24,
+   "min": 2003.1,
+   "max": 9999.54,
+   "skew": 0.03,
+   "iqr_outliers": 0
+  },
+  {
+   "metric": "ROAS",
+   "n": 5400,
+   "mean": 2.38,
+   "median": 1.97,
+   "sd": 1.56,
+   "min": 0.41,
+   "max": 9.68,
+   "skew": 1.54,
+   "iqr_outliers": 339
+  },
+  {
+   "metric": "CTR",
+   "n": 5400,
+   "mean": 0.14,
+   "median": 0.1,
+   "sd": 0.13,
+   "min": 0.01,
+   "max": 0.96,
+   "skew": 2.32,
+   "iqr_outliers": 434
+  },
+  {
+   "metric": "Conversion rate",
+   "n": 5400,
+   "mean": 0.14,
+   "median": 0.1,
+   "sd": 0.13,
+   "min": 0.01,
+   "max": 0.94,
+   "skew": 2.31,
+   "iqr_outliers": 459
+  },
+  {
+   "metric": "Damage rate (damaged / received)",
+   "n": 46761,
+   "mean": 0.18,
+   "median": 0.0,
+   "sd": 0.36,
+   "min": 0.0,
+   "max": 2.0,
+   "skew": 2.7,
+   "iqr_outliers": 844
+  }
+ ],
+ "missing": [
+  {
+   "table": "customers",
+   "column": "avg_order_value_in_dataset",
+   "missing": 328,
+   "pct": 13.12
+  },
+  {
+   "table": "customers",
+   "column": "first_order_date",
+   "missing": 328,
+   "pct": 13.12
+  },
+  {
+   "table": "delivery_performance",
+   "column": "reasons_if_delayed",
+   "missing": 1902,
+   "pct": 38.04
+  },
+  {
+   "table": "delivery_performance",
+   "column": "delay_reason_clean",
+   "missing": 3470,
+   "pct": 69.4
+  }
+ ],
+ "weather_matched_orders": 2347,
+ "damaged_gt_received_rows": 29255,
+ "inventory_rows": 75172
+}

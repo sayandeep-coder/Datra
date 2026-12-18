@@ -1,0 +1,66 @@
+[
+  {
+    "event": "run.started",
+    "frame": "event: run.started\nid: 1\ndata: {\"seq\":1,\"event\":\"run.started\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"conversation_id\":\"d3dfe0e2-6f3a-40ef-8d16-3fe78661e4b2\",\"user_message_id\":\"b4444acc-d830-4848-bb32-f8c1cda250aa\",\"assistant_message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 2\ndata: {\"seq\":2,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"planning\",\"label\":\"Understanding your question\",\"state\":\"started\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 3\ndata: {\"seq\":3,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"planning\",\"label\":\"Understanding your question\",\"state\":\"done\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 4\ndata: {\"seq\":4,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"querying_data\",\"label\":\"Querying data\",\"state\":\"started\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 5\ndata: {\"seq\":5,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"querying_data\",\"label\":\"Querying data\",\"state\":\"done\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 6\ndata: {\"seq\":6,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"analysing\",\"label\":\"Analysing results\",\"state\":\"started\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 7\ndata: {\"seq\":7,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"analysing\",\"label\":\"Analysing results\",\"state\":\"done\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 8\ndata: {\"seq\":8,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"verifying\",\"label\":\"Verifying the answer\",\"state\":\"started\"}}"
+  },
+  {
+    "event": "progress",
+    "frame": "event: progress\nid: 9\ndata: {\"seq\":9,\"event\":\"progress\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"stage\":\"verifying\",\"label\":\"Verifying the answer\",\"state\":\"done\"}}"
+  },
+  {
+    "event": "answer.delta",
+    "frame": "event: answer.delta\nid: 10\ndata: {\"seq\":10,\"event\":\"answer.delta\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"text\":\"Average delivery time was 20.09 minutes. \",\"source\":\"verified_answer\"}}"
+  },
+  {
+    "event": "answer.delta",
+    "frame": "event: answer.delta\nid: 11\ndata: {\"seq\":11,\"event\":\"answer.delta\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"text\":\"(asked: What was the average delivery time in \",\"source\":\"verified_answer\"}}"
+  },
+  {
+    "event": "answer.delta",
+    "frame": "event: answer.delta\nid: 12\ndata: {\"seq\":12,\"event\":\"answer.delta\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"text\":\"Oc)\",\"source\":\"verified_answer\"}}"
+  },
+  {
+    "event": "artifact",
+    "frame": "event: artifact\nid: 13\ndata: {\"seq\":13,\"event\":\"artifact\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"id\":\"286355ce-e1ef-4462-98b3-e06443f844fa:chart:0\",\"kind\":\"chart\",\"spec\":{\"kind\":\"kpi\",\"title\":\"avg\",\"x\":null,\"y\":null,\"labels\":[\"avg_delivery_minutes\"],\"series\":[{\"name\":\"avg_delivery_minutes\",\"values\":[20.09]}],\"unit\":\"minutes\",\"notes\":null}}}"
+  },
+  {
+    "event": "artifact",
+    "frame": "event: artifact\nid: 14\ndata: {\"seq\":14,\"event\":\"artifact\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"id\":\"286355ce-e1ef-4462-98b3-e06443f844fa:chart:1\",\"kind\":\"chart\",\"spec\":{\"kind\":\"bar\",\"title\":\"by day\",\"x\":{\"label\":\"day\",\"unit\":null,\"type\":\"category\"},\"y\":{\"label\":\"minutes\",\"unit\":null,\"type\":\"numeric\"},\"labels\":[\"Mon\",\"Tue\"],\"series\":[{\"name\":\"minutes\",\"values\":[19.0,21.0]}],\"unit\":null,\"notes\":null}}}"
+  },
+  {
+    "event": "artifact",
+    "frame": "event: artifact\nid: 15\ndata: {\"seq\":15,\"event\":\"artifact\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"id\":\"286355ce-e1ef-4462-98b3-e06443f844fa:table:0\",\"kind\":\"table\",\"spec\":{\"title\":\"avg\",\"columns\":[\"avg_delivery_minutes\",\"orders\"],\"rows\":[[20.09,247]],\"total_rows\":1,\"truncated\":false}}}"
+  },
+  {
+    "event": "run.completed",
+    "frame": "event: run.completed\nid: 16\ndata: {\"seq\":16,\"event\":\"run.completed\",\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"data\":{\"run_id\":\"2fa335c9-5629-4dc9-a51a-07f8b750cb21\",\"conversation_id\":\"d3dfe0e2-6f3a-40ef-8d16-3fe78661e4b2\",\"message_id\":\"286355ce-e1ef-4462-98b3-e06443f844fa\",\"status\":\"ok\",\"response\":{\"schema_version\":\"1.0\",\"status\":\"ok\",\"answer\":\"Average delivery time was 20.09 minutes. (asked: What was the average delivery time in Oc)\",\"metrics\":[{\"name\":\"avg_delivery_minutes\",\"value\":20.09,\"unit\":\"minutes\",\"description\":null}],\"tables\":[{\"title\":\"avg\",\"columns\":[\"avg_delivery_minutes\",\"orders\"],\"rows\":[[20.09,247]],\"total_rows\":1,\"truncated\":false}],\"charts\":[{\"kind\":\"kpi\",\"title\":\"avg\",\"x\":null,\"y\":null,\"labels\":[\"avg_delivery_minutes\"],\"series\":[{\"name\":\"avg_delivery_minutes\",\"values\":[20.09]}],\"unit\":\"minutes\",\"notes\":null},{\"kind\":\"bar\",\"title\":\"by day\",\"x\":{\"label\":\"day\",\"unit\":null,\"type\":\"category\"},\"y\":{\"label\":\"minutes\",\"unit\":null,\"type\":\"numeric\"},\"labels\":[\"Mon\",\"Tue\"],\"series\":[{\"name\":\"minutes\",\"values\":[19.0,21.0]}],\"unit\":null,\"notes\":null}],\"evidence\":[{\"kind\":\"sql\",\"id\":\"sql:avg_delivery_time\",\"summary\":\"1 row(s) from v_ai_orders\",\"score\":null,\"detail\":{}}],\"warnings\":[\"Denominator: orders in the period with a delivery time.\"],\"context\":{\"session_id\":\"d3dfe0e26f3a40ef8d163fe78661e4b2\",\"intent\":\"sql\",\"metric\":\"average delivery time\",\"filters\":{\"area\":\"Downtown\"},\"date_range\":\"2024-10-01..2024-11-01\"},\"follow_ups\":[\"How does this compare with September 2024?\"],\"usage\":{\"llm_calls\":3,\"input_tokens\":100,\"output_tokens\":40,\"latency_ms\":0,\"repairs\":0,\"error_categories\":[]}},\"conversation\":{\"id\":\"d3dfe0e2-6f3a-40ef-8d16-3fe78661e4b2\",\"title\":\"What was the average delivery time in October 2024?\",\"last_message_at\":\"2026-12-18 09:55:57.243198+00:00\",\"updated_at\":\"2026-12-18 09:55:57.243198+00:00\"}}}"
+  }
+]

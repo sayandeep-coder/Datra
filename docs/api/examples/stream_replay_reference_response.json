@@ -1,0 +1,7 @@
+{
+  "run_id": "2fa335c9-5629-4dc9-a51a-07f8b750cb21",
+  "status": "completed",
+  "user_message_id": "b4444acc-d830-4848-bb32-f8c1cda250aa",
+  "assistant_message_id": "286355ce-e1ef-4462-98b3-e06443f844fa",
+  "retrieve": "GET /api/v1/runs/2fa335c9-5629-4dc9-a51a-07f8b750cb21"
+}

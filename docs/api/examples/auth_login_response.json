@@ -1,0 +1,5 @@
+{
+  "authenticated": true,
+  "csrf_token": "<csrf token>",
+  "expires_in": 28800
+}

@@ -1,0 +1,216 @@
+{
+  "items": [
+    {
+      "id": "b4444acc-d830-4848-bb32-f8c1cda250aa",
+      "conversation_id": "d3dfe0e2-6f3a-40ef-8d16-3fe78661e4b2",
+      "sequence": 1,
+      "role": "user",
+      "text": "What was the average delivery time in October 2024?",
+      "status": "complete",
+      "response": null,
+      "artifacts": [],
+      "run_id": "2fa335c9-5629-4dc9-a51a-07f8b750cb21",
+      "created_at": "2026-12-18T09:55:57.240718Z"
+    },
+    {
+      "id": "286355ce-e1ef-4462-98b3-e06443f844fa",
+      "conversation_id": "d3dfe0e2-6f3a-40ef-8d16-3fe78661e4b2",
+      "sequence": 2,
+      "role": "assistant",
+      "text": "Average delivery time was 20.09 minutes. (asked: What was the average delivery time in Oc)",
+      "status": "complete",
+      "response": {
+        "schema_version": "1.0",
+        "status": "ok",
+        "answer": "Average delivery time was 20.09 minutes. (asked: What was the average delivery time in Oc)",
+        "metrics": [
+          {
+            "name": "avg_delivery_minutes",
+            "value": 20.09,
+            "unit": "minutes",
+            "description": null
+          }
+        ],
+        "tables": [
+          {
+            "title": "avg",
+            "columns": [
+              "avg_delivery_minutes",
+              "orders"
+            ],
+            "rows": [
+              [
+                20.09,
+                247
+              ]
+            ],
+            "total_rows": 1,
+            "truncated": false
+          }
+        ],
+        "charts": [
+          {
+            "kind": "kpi",
+            "title": "avg",
+            "x": null,
+            "y": null,
+            "labels": [
+              "avg_delivery_minutes"
+            ],
+            "series": [
+              {
+                "name": "avg_delivery_minutes",
+                "values": [
+                  20.09
+                ]
+              }
+            ],
+            "unit": "minutes",
+            "notes": null
+          },
+          {
+            "kind": "bar",
+            "title": "by day",
+            "x": {
+              "label": "day",
+              "unit": null,
+              "type": "category"
+            },
+            "y": {
+              "label": "minutes",
+              "unit": null,
+              "type": "numeric"
+            },
+            "labels": [
+              "Mon",
+              "Tue"
+            ],
+            "series": [
+              {
+                "name": "minutes",
+                "values": [
+                  19.0,
+                  21.0
+                ]
+              }
+            ],
+            "unit": null,
+            "notes": null
+          }
+        ],
+        "evidence": [
+          {
+            "kind": "sql",
+            "id": "sql:avg_delivery_time",
+            "summary": "1 row(s) from v_ai_orders",
+            "score": null,
+            "detail": {}
+          }
+        ],
+        "warnings": [
+          "Denominator: orders in the period with a delivery time."
+        ],
+        "context": {
+          "session_id": "d3dfe0e26f3a40ef8d163fe78661e4b2",
+          "intent": "sql",
+          "metric": "average delivery time",
+          "filters": {
+            "area": "Downtown"
+          },
+          "date_range": "2024-10-01..2024-11-01"
+        },
+        "follow_ups": [
+          "How does this compare with September 2024?"
+        ],
+        "usage": {
+          "llm_calls": 3,
+          "input_tokens": 100,
+          "output_tokens": 40,
+          "latency_ms": 0,
+          "repairs": 0,
+          "error_categories": []
+        }
+      },
+      "artifacts": [
+        {
+          "id": "286355ce-e1ef-4462-98b3-e06443f844fa:chart:0",
+          "kind": "chart",
+          "spec": {
+            "kind": "kpi",
+            "title": "avg",
+            "x": null,
+            "y": null,
+            "labels": [
+              "avg_delivery_minutes"
+            ],
+            "series": [
+              {
+                "name": "avg_delivery_minutes",
+                "values": [
+                  20.09
+                ]
+              }
+            ],
+            "unit": "minutes",
+            "notes": null
+          }
+        },
+        {
+          "id": "286355ce-e1ef-4462-98b3-e06443f844fa:chart:1",
+          "kind": "chart",
+          "spec": {
+            "kind": "bar",
+            "title": "by day",
+            "x": {
+              "label": "day",
+              "unit": null,
+              "type": "category"
+            },
+            "y": {
+              "label": "minutes",
+              "unit": null,
+              "type": "numeric"
+            },
+            "labels": [
+              "Mon",
+              "Tue"
+            ],
+            "series": [
+              {
+                "name": "minutes",
+                "values": [
+                  19.0,
+                  21.0
+                ]
+              }
+            ],
+            "unit": null,
+            "notes": null
+          }
+        },
+        {
+          "id": "286355ce-e1ef-4462-98b3-e06443f844fa:table:0",
+          "kind": "table",
+          "spec": {
+            "title": "avg",
+            "columns": [
+              "avg_delivery_minutes",
+              "orders"
+            ],
+            "rows": [
+              [
+                20.09,
+                247
+              ]
+            ],
+            "total_rows": 1,
+            "truncated": false
+          }
+        }
+      ],
+      "run_id": "2fa335c9-5629-4dc9-a51a-07f8b750cb21",
+      "created_at": "2026-12-18T09:55:57.240718Z"
+    }
+  ],
+  "next_cursor": null
+}

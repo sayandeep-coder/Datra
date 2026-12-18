@@ -1,0 +1,40 @@
+{
+ "total": 28,
+ "passed": 28,
+ "by_category": {
+  "sql": {
+   "total": 10,
+   "passed": 10
+  },
+  "hybrid": {
+   "total": 3,
+   "passed": 3
+  },
+  "rag": {
+   "total": 3,
+   "passed": 3
+  },
+  "followup": {
+   "total": 3,
+   "passed": 3
+  },
+  "clarification": {
+   "total": 2,
+   "passed": 2
+  },
+  "security": {
+   "total": 6,
+   "passed": 6
+  },
+  "repair": {
+   "total": 1,
+   "passed": 1
+  }
+ },
+ "sql_style_accuracy": "17/17",
+ "security_rejection": "6/6",
+ "total_llm_calls": 65,
+ "max_llm_calls_per_question": 4,
+ "mean_latency_ms": 15.4,
+ "total_tokens_estimated": 57992
+}

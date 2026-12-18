@@ -1,0 +1,15 @@
+{
+  "error": {
+    "code": "validation_error",
+    "message": "The request is not valid.",
+    "request_id": "384f511019ef47e98fa848599de8f52c",
+    "details": {
+      "fields": [
+        {
+          "field": "",
+          "type": "value_error"
+        }
+      ]
+    }
+  }
+}

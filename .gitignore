@@ -1,0 +1,32 @@
+# Secrets: ignore .env and variants except the template
+.env
+.env.*
+!.env.example
+secrets/
+
+# Datasets (raw, processed, rejected, supplementary/cache) - may contain PII
+data/
+Data/
+*.csv
+*.xlsx
+
+# Private logs and generated reports with row-level detail
+*.log
+logs/
+reports/kpi/
+
+# Python / venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local agent state
+.claude/settings.local.json
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+frontend/*.tsbuildinfo

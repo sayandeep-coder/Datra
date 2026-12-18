@@ -1,0 +1,8 @@
+{
+  "_comment": "Datra's internal AI engine (Phase 2, Anthropic API). Separate from .claude/settings.json, which configures the coding agent only. Enabled for Phase 2 live use (owner decision). Each request is budget-limited. The API key lives only in the owner's real .env (ANTHROPIC_API_KEY).",
+  "enabled": true,
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "effort": "medium",
+  "api_key_env_var": "ANTHROPIC_API_KEY"
+}
